@@ -1,0 +1,20 @@
+{
+  "name": "mokafaa_client",
+  "package": "mokafaa-client",
+  "version": "1.0.0",
+  "title": "مكتبة mokafaa_client للغة APL",
+  "description": "مكتبة mokafaa_client للغة APL. كلمات عربية للغة APL تلف حزمة mokafaa_client.",
+  "entry": "mokafaa_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mokafaa-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mokafaa_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mokafaa_client"
+}
